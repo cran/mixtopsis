@@ -1,0 +1,34 @@
+Package: mixtopsis
+Type: Package
+Title: Mixed-Scale TOPSIS for Multi-Criteria Decision Making
+Version: 0.0.1
+Date: 2026-10-29
+Authors@R: c(person("Cagatay", "Cebeci", email = "cebecicagatay@gmail.com", role = c("aut", "cre")))
+Description: Ranks decision alternatives with an extension of the Technique
+    for Order of Preference by Similarity to Ideal Solution (TOPSIS,
+    Hwang and Yoon (1981) <doi:10.1007/978-3-642-48318-9>) that handles
+    decision matrices with mixed-scale criteria, namely numeric, ordinal and
+    nominal variables.  Each criterion is declared as a benefit or a cost and
+    receives a user-defined weight.  Scale types can be supplied or inferred
+    automatically, and preferred levels of nominal criteria can be set by the
+    user or chosen from the most or least frequent level.  Distances of each
+    alternative to the positive ideal solution and to the negative ideal
+    solution are computed as weighted Gower dissimilarities (Gower (1971)
+    <doi:10.2307/2528823>), range-normalised for numeric and ordinal criteria
+    and simple matching for nominal criteria.  The closeness coefficient,
+    the final ranking and the contribution of each criterion to the score are
+    returned.  Further functions perform weight sensitivity analysis by gradual
+    or random modification of the initial weights, and visualise results as
+    heatmaps, pie, radar, dot and bar charts, or principal component analysis
+    (PCA) plots.  The method is described in Cebeci, Turan and Cetin Tas (2026)
+    <doi:10.3390/drones10110801>.
+Depends: R (>= 4.5.0)
+License: GPL (>= 2)
+Imports: fmsb, factoextra, ggplot2, gplots
+Suggests: knitr, rmarkdown
+NeedsCompilation: no
+Packaged: 2026-11-18 07:50:35 UTC; user1
+Author: Cagatay Cebeci [aut, cre]
+Maintainer: Cagatay Cebeci <cebecicagatay@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-12 10:10:02 UTC

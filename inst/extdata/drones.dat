@@ -1,0 +1,7 @@
+Alt	TYPE	TARE	MTOW	PW	MLS	MAS	MDS	MASS	MSWS	AUTO	QPCO	OBC	BT	NBV	MBC	BC	BW	5G	FES	REG
+HXC1	Hexacopter	5	14	6	100	720	14.5	14.5	70	30	NO	YES	6SLi-Po	22.2	550	22000	3	NO	5	NAT
+HXC2	Hexacopter	6	15.5	3.5	80	540	14.5	14.5	65	60	NO	YES	6SLi-Ion	22.2	300	30000	3	YES	8	NAT
+HYB1	Hybrid	8.5	16.5	2	120	180	10	14.5	50	150	NO	YES	12SLi-Ion	44.4	350	17500	3	NO	7	NAT
+QC1	Quadcopter	5	18	7	80	540	14	14.5	70	90	YES	YES	12SLi-Ion	22.2	175	17500	2.85	YES	8	EU
+BC	1	-1	-1	1	1	1	1	1	1	1	1	1	1	-1	1	-1	1	1	1	1
+SC	nominal	numeric	numeric	numeric	numeric	numeric	numeric	numeric	numeric	numeric	numeric	asym	asym	nominal	numeric	numeric	numeric	numeric	ordinal	sym

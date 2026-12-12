@@ -1,0 +1,18 @@
+citHeader("Please cite the following article when using the MixTOPSIS package:")
+
+bibentry(
+  bibtype = "Article",
+  title = "MixTOPSIS: A TOPSIS Extension Incorporating Gower Distances for Selecting Unmanned Aerial Vehicles with Mixed-Scale Attributes",
+  author = c(
+    person(given = "C.", family = "Cebeci"),
+    person(given = "E.", family = "Turan"),
+    person(given = "I.", family = "Cetin Tas")
+  ),
+  journal = "Drones",
+  year = "2026",
+  volume = "10",
+  number = "11",
+  eid = "801",
+  doi = "10.3390/drones10110801",
+  url = "https://doi.org/10.3390/drones10110801"
+)

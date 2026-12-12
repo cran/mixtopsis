@@ -1,0 +1,7 @@
+exportPattern("^[^\\.]")
+import("fmsb", "factoextra", "gplots", "ggplot2")
+importFrom("grDevices", "colorRampPalette", "colors", "rainbow")
+importFrom("graphics", "barplot", "dotchart", "legend", "pie", "text")
+importFrom("stats", "heatmap", "prcomp", "runif","setNames")
+importFrom("utils", "head", "tail")
+

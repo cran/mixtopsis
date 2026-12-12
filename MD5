@@ -1,0 +1,15 @@
+e62e0ed86050e47e0a98f520ecfd1df5 *DESCRIPTION
+bd50f4783b14b2d3b4d355f66320a2fe *NAMESPACE
+e4b60afc99e75103967f2a01d227bd25 *R/gengradwei.R
+c8efcf602ce7deb371b6a1b835876755 *R/genrandwei.R
+b660e3fbbc582c4d1f36ff68576e672b *R/mixtopsis.R
+44ff6717379533e7416fe7e96336c654 *R/vismixtopsis.R
+f9c692063bea2bc3b8d97776ef71637b *R/weisana.R
+f204bab926f7dfd3e403dd832fda3473 *inst/CITATION
+bf0d06672e57d65e747e606ebe9b7f23 *inst/extdata/drones.dat
+84adcf015273b5fcfde964abe223913d *inst/extdata/drones2.dat
+77b1a1d1002ab7de94bad0134285643a *man/gengradwei.Rd
+dd8e013d06797578b336267aaa890652 *man/genrandwei.Rd
+79b5ea186973b4615cd3507e80a3efb4 *man/mixtopsis.Rd
+cc344b88d49660aaeda83b0aba1cc706 *man/vismixtopsis.Rd
+0103791cce0e484615e7e071405f9d33 *man/weisana.Rd
